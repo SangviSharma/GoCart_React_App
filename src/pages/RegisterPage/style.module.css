@@ -1,0 +1,14 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1d5176;
+  padding: 20px;
+}
+
+.cardWrapper {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 10px;
+}
